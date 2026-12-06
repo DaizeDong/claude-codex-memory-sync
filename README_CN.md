@@ -1,10 +1,12 @@
-# Claude → Codex 配置桥接
+# Claude Code 到 Codex 的配置桥接工具
 
 <!-- infra:badges:start -->
 ![Infra](https://img.shields.io/badge/Infra-yes-teal) ![Layer](https://img.shields.io/badge/Layer-L3%20runtime-orange) ![Kind](https://img.shields.io/badge/Kind-sync-informational) ![Residence](https://img.shields.io/badge/Residence-on--demand-lightgrey) ![Autostart](https://img.shields.io/badge/Autostart-none-lightgrey) ![Visibility](https://img.shields.io/badge/Visibility-public-brightgreen)
 <!-- infra:badges:end -->
 
-将同机 Claude Code 的技能、指令、兼容 MCP 配置、已审阅的 hook 适配器及项目记忆接入 Codex。先预览并备份受管改动，再应用；所有权校验保护后续人工修改，原生记忆投递只覆盖明确授权的范围。
+在同一台 Windows 电脑上，可以在 OpenAI Codex 里继续使用已有的 Claude Code 技能、指令和项目记忆。
+
+工具会把支持的技能链接到 `~/.agents/skills`，导入兼容的 MCP 配置，并把项目笔记归档为 Markdown 文件。先运行 `.\sync-all.cmd --dry-run`，就能看到哪些内容会变动、哪些冲突需要处理。
 
 [![许可证：MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![语言](https://img.shields.io/badge/Languages-EN%20%2F%20CN-blue?style=flat)](#语言)

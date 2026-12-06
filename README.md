@@ -1,10 +1,12 @@
-# Claude → Codex Profile Bridge
+# Claude Code to Codex Profile Bridge
 
 <!-- infra:badges:start -->
 ![Infra](https://img.shields.io/badge/Infra-yes-teal) ![Layer](https://img.shields.io/badge/Layer-L3%20runtime-orange) ![Kind](https://img.shields.io/badge/Kind-sync-informational) ![Residence](https://img.shields.io/badge/Residence-on--demand-lightgrey) ![Autostart](https://img.shields.io/badge/Autostart-none-lightgrey) ![Visibility](https://img.shields.io/badge/Visibility-public-brightgreen)
 <!-- infra:badges:end -->
 
-Bridge supported Claude Code skills, instructions, MCP settings, reviewed hook adapters, and project memory into Codex on the same machine. Preview and back up managed changes before applying them. Ownership checks protect later user edits; native memory delivery requires an explicit authorized scope.
+Use your Claude Code skills, instructions, and project memory in OpenAI Codex on the same Windows machine.
+
+The bridge links supported skills into `~/.agents/skills`, imports compatible MCP settings, and archives project notes as Markdown. Run `.\sync-all.cmd --dry-run` to see which changes it would make and which conflicts need review.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Languages](https://img.shields.io/badge/Languages-EN%20%2F%20CN-blue?style=flat)](#languages)
